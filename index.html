@@ -69,6 +69,13 @@
     .closing { display: flex; align-items: center; justify-content: space-between; gap: 30px; padding: 37px; border: 1px solid #e539464d; border-radius: 17px; background: radial-gradient(ellipse at 80% 0%, #e5394633, transparent 52%), var(--surface); }
     .closing h2 { margin: 7px 0 6px; font-size: clamp(25px, 3vw, 34px); }
     .closing p { margin: 0; color: var(--muted); font-size: 13px; }
+    .plans { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; }
+    .plan-card { min-height: 170px; padding: 21px; border: 1px solid #e539464d; border-radius: 13px; background: linear-gradient(150deg, #201416, #121418); }
+    .plan-card h3 { min-height: 2.8em; margin: 0 0 18px; color: #f7f7f8; font-size: 14px; font-weight: 700; line-height: 1.4; }
+    .plan-price { color: var(--accent-bright); font-size: clamp(26px, 3vw, 36px); font-weight: 800; letter-spacing: -.04em; line-height: 1.1; }
+    @media (max-width: 820px) {
+      .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
     footer { display: flex; justify-content: space-between; gap: 20px; padding: 25px 0 32px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; }
     @media (max-width: 820px) {
       .hero { min-height: 0; grid-template-columns: 1fr; gap: 38px; padding: 65px 0; }
@@ -94,6 +101,7 @@
       .poster { min-height: 57px; padding: 5px; font-size: 8px; }
       .section { padding: 58px 0; }
       .features { gap: 8px; }
+      .plans { grid-template-columns: 1fr; }
       .feature { min-height: 180px; padding: 14px; }
       .feature h3 { margin-top: 13px; font-size: 13px; }
       .feature p { font-size: 11px; }
@@ -184,6 +192,21 @@
             <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.7"/><path d="m9 4 3 16m3-16 3 16M4 9h16M4 15h16" stroke="currentColor" stroke-width="1.4"/></svg></span>
             <h3>Filmes e muito mais</h3><p>Encontre filmes e outros conteúdos para diferentes gostos.</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="planos" aria-labelledby="planos-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Planos</span>
+          <h2 id="planos-title">Planos UniTV</h2>
+        </div>
+        <div class="plans">
+          <article class="plan-card"><h3>1 PLANO MENSAL (31 dias)</h3><div class="plan-price">R$ 25,00</div></article>
+          <article class="plan-card"><h3>1 PLANO TRIMESTRAL</h3><div class="plan-price">R$ 70,00</div></article>
+          <article class="plan-card"><h3>1 PLANO SEMESTRAL</h3><div class="plan-price">R$ 120,00</div></article>
+          <article class="plan-card"><h3>1 PLANO ANUAL (365 dias)</h3><div class="plan-price">R$ 170,00</div></article>
         </div>
       </div>
     </section>
