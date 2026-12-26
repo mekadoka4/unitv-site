@@ -115,6 +115,21 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: .01ms !important; }
     }
+    .overview-head { max-width: 900px; margin: 0 auto 38px; text-align: center; }
+    .overview-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; }
+    .overview-column { min-width: 0; color: #c7c8cd; line-height: 1.8; }
+    .overview-column p { margin-bottom: 18px; }
+    .overview-column h3 { margin: 0 0 14px; color: var(--text); font-size: 20px; line-height: 1.35; }
+    .overview-column strong { color: var(--text); }
+    .overview-list { margin: 0 0 20px; padding-left: 1.5em; }
+    .overview-list li { padding-left: 2px; }
+    .overview-list li + li { margin-top: 14px; }
+    .overview-callout { margin-top: 24px; padding: 23px; border-left: 3px solid var(--accent); border-radius: 0 13px 13px 0; background: linear-gradient(135deg, #201416, #121418); }
+    .overview-callout h3 { font-size: 17px; }
+    .overview-callout p { margin: 0; }
+    @media (max-width: 820px) {
+      .overview-grid { grid-template-columns: 1fr; gap: 20px; }
+    }
   </style>
 </head>
 <body>
@@ -195,6 +210,37 @@
             <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.7"/><path d="m9 4 3 16m3-16 3 16M4 9h16M4 15h16" stroke="currentColor" stroke-width="1.4"/></svg></span>
             <h3>Filmes e muito mais</h3><p>Encontre filmes e outros conteúdos para diferentes gostos.</p>
           </article>
+        </div>
+      </div>
+    </section>
+`r`n    <section class="section" id="visao-geral" aria-labelledby="overview-title">
+      <div class="wrap">
+        <header class="section-head overview-head">
+          <span class="eyebrow">VISÃO GERAL DA APLICAÇÃO</span>
+          <h2 id="overview-title">O que é a UniTV e por que ela se tornou referência em dispositivos Android?</h2>
+          <p>Entenda a arquitetura do aplicativo, os modos de navegação para controle remoto e tela sensível ao toque e como o ecossistema opera no Brasil.</p>
+        </header>
+        <div class="overview-grid">
+          <div class="overview-column">
+            <p>A <strong>UniTV</strong> é uma aplicação de mídia e entretenimento digital desenvolvida especificamente para o ecossistema Android, projetada para centralizar a reprodução de transmissões ao vivo e catálogos sob demanda em uma única interface gráfica otimizada. Ao contrário de reprodutores genéricos que exigem configurações manuais complexas de listas externas a cada acesso, a plataforma <strong>UniTV Brasil</strong> opera com autenticação direta vinculada à conta do usuário ou ao código de recarga ativo.</p>
+            <p>Um dos principais fatores técnicos que explicam a ampla adoção da UniTV em residências brasileiras é a sua <strong>arquitetura híbrida de interface</strong>. O aplicativo reconhece se está sendo executado em uma tela grande (como uma Smart TV com Google TV, Android TV ou aparelho TV Box conectado via cabo HDMI) ou em um dispositivo portátil (como smartphones e tablets Android). Na televisão, todos os menus, filtros de categorias, barras de pesquisa e controles de reprodução respondem de forma fluida às setas direcionais do controle remoto padrão (D-Pad). Já nos telefones celulares, a navegação é adaptada para gestos de toque na vertical e modo paisagem em tela cheia.</p>
+            <p>Além da organização visual intuitiva — dividida em abas claras como programação linear, destaques da semana, cinema, séries, conteúdo infantil, animações e exploração por gênero ou ano — a aplicação conta com decodificação por hardware integrada. Isso significa que mesmo aparelhos TV Box de entrada ou televisores com processadores intermediários conseguem navegar pelo catálogo sem lentidão excessiva nos menus.</p>
+            <aside class="overview-callout" aria-labelledby="overview-trial-title">
+              <h3 id="overview-trial-title">Transparência sobre o Período de Avaliação Inicial</h3>
+              <p>Para novos usuários que instalam o aplicativo pela primeira vez em um dispositivo elegível, <strong>o teste inicial de avaliação é liberado de forma 100% automática diretamente dentro do próprio aplicativo</strong> logo após a conclusão da instalação. Não é necessário solicitar códigos avulsos de teste no WhatsApp: basta baixar, abrir o app no aparelho e verificar o funcionamento. Quando desejar manter ou renovar seu acesso contínuo, nosso atendimento comercial realiza a <strong>recarga UniTV</strong> mensal ou anual.</p>
+            </aside>
+          </div>
+          <div class="overview-column">
+            <h3>Como funciona a UniTV na prática?</h3>
+            <p>O funcionamento técnico da <strong>UniTV</strong> baseia-se na comunicação em tempo real entre o aplicativo instalado no seu dispositivo compatível e os servidores de distribuição de fluxo multimídia, autenticados por credenciais de acesso ou código de recarga (PIN de ativação). Para compreender todo o ciclo de uso, vale observar os quatro pilares operacionais do sistema:</p>
+            <ol class="overview-list">
+              <li><strong>Instalação do Pacote Android (.APK):</strong> Como ocorre com diversos aplicativos especializados para TV Box e Android TV que distribuem pacotes próprios de atualização rápida, a instalação é feita por meio do instalador dedicado no sistema Android do aparelho (seja diretamente pelo navegador, gerenciador de arquivos ou aplicativo auxiliar de download).</li>
+              <li><strong>Identificação do Dispositivo e Avaliação Automática:</strong> Ao iniciar a aplicação pela primeira vez conectado à internet, o software valida o ambiente do aparelho. Caso seja o primeiro registro daquele equipamento, a própria plataforma concede automaticamente o período demonstrativo para que o usuário avalie a estabilidade na sua rede Wi-Fi ou cabo de rede.</li>
+              <li><strong>Vinculação de Conta e Recarga UniTV:</strong> Para uso regular sem interrupções após o período inicial ou para renovação de assinatura existente, o usuário adquire um plano (Mensal de R$ 25,00 ou Anual de R$ 180,00). A ativação pode ocorrer via código de recarga de 16 dígitos inserido na aba de perfil do aplicativo ou mediante vinculação direta na conta cadastrada.</li>
+              <li><strong>Sincronização Contínua do Catálogo:</strong> Uma vez ativo, o aplicativo atualiza automaticamente os guias de programação (EPG), capas, sinopses e listas de categorias toda vez que é aberto, sem exigir que o morador reinstale o programa semanalmente.</li>
+            </ol>
+            <p>Dessa forma, entender <strong>como funciona a UniTV</strong> permite que qualquer pessoa — mesmo sem conhecimentos avançados de informática — configure sua televisão ou celular em poucos minutos e mantenha o controle total sobre quando deseja renovar seu plano, sem cobranças surpresa em cartão de crédito.</p>
+          </div>
         </div>
       </div>
     </section>
