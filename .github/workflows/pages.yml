@@ -29,6 +29,7 @@ jobs:
         run: |
           mkdir -p public
           cp index.html public/index.html
+          cp guia-download.html public/guia-download.html
           cp -R assets public/assets
       - uses: actions/upload-pages-artifact@v3
         with:
